@@ -3,13 +3,69 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
   <title>Assignment 4</title>
 </head>
-<body>
+<body class="bg-[#F8FAFC] py-[60px] w-[1110px] mx-auto font-[Geist, sans-serif] px-[10px]">
 
-  <h1>Hello World</h1>
+<!-- header-section-design  -->
 
+  <header class="space-y-[20px]">
+    <div class=" px-[15px]">
+     <h1 class="text-2xl md:text-5xl font-bold text-[#002C5C] mb-[20px]">Job Application Tracker</h1>
+    </div>
+
+<!-- count card section  -->
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-[15px] px-[15px]">
+      <div class="bg-white p-[20px] rounded-md  border border-black/8">
+        <p class="text-[#323B49] font-medium">Total</p>
+        <p id="total" class="text-[28px] font-bold text-[#002C5C]">0</p>
+      </div>
+      <div class="bg-white p-[20px] rounded-md  border border-black/8">
+        <p class="text-[#323B49] font-medium">Interview</p>
+        <p id="interview" class="text-[28px] font-bold text-[#10B981]">0</p>
+      </div>
+      <div class="bg-white p-[20px] rounded-md  border border-black/8">
+        <p class="text-[#323B49] font-medium">Rejected</p>
+        <p id="rejected" class="text-[28px] font-bold text-[#EF4444]">0</p>
+      </div>
+    </div>
+
+  </header>
+
+<hr class="mx-[15px] my-[30px] text-[#E6E7E9]">
+  <!-- main-section  -->
+   <main class="mx-[15px]">
+
+     <!-- jobs-available section  -->
+    <div class="flex justify-between items-center mb-[20px]">
+
+      <div>
+       <h3 class="text md:text-2xl font-bold ">Available Jobs</h3>
+      </div>
+      <div class="flex items-center gap-1">
+       <p class="text-[#64748B]">0</p>
+       <p class="text-[#64748B]">Jobs</p>
+      </div>
+
+    </div>
+    
+    <!-- jobs-button-section  -->
+    <div class="flex gap-5">
+
+      <button id="allJob-btn"    class="px-5 py-1 bg-white rounded-[4px]">All</button>
+      <button id="interview-btn" class="px-5 py-1 bg-white rounded-[4px]">Interview</button>
+      <button id="rejected-btn"  class="px-5 py-1 bg-white rounded-[4px]">Rejected</button>
+    </div>
+
+   </main>
 
 <!-- Link js script file -->
 <script src="script.js"></script>
